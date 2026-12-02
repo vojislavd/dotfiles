@@ -8,21 +8,6 @@ DOTFILES=$(cd $(dirname "${BASH_SOURCE[0]}") && pwd)
 rm -rf $HOME/.bash_aliases
 ln -s $DOTFILES/.bash_aliases $HOME/.bash_aliases
 
-# Script setup-laravel
-rm -rf $SCRIPTS/setup-laravel.sh
-ln -s $DOTFILES/scripts/setup-laravel.sh $SCRIPTS/setup-laravel.sh
-
-# Script remove-laravel
-rm -rf $SCRIPTS/remove-laravel.sh
-ln -s $DOTFILES/scripts/remove-laravel.sh $SCRIPTS/remove-laravel.sh
-
-# Setup VS Code configs
-bash $DOTFILES/scripts/install-vscode-setup.sh
-
-# Download mp3 from Youtube
-rm -rf $SCRIPTS/download-yt-mp3.sh
-ln -s $DOTFILES/scripts/download-yt-mp3.sh $SCRIPTS/download-yt-mp3.sh
-
 # Nvim
 rm -rf $HOME/.config/nvim
 ln -s $DOTFILES/nvim $HOME/.config/nvim
