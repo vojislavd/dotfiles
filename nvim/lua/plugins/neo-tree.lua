@@ -7,7 +7,7 @@ return {
 		'MunifTanjim/nui.nvim',
 	},
 	keys = {
-		{ '<leader>n', ':Neotree reveal toggle<CR>' },
+		{ '<leader>n', '<cmd>Neotree reveal toggle<CR>', desc = 'File tree' },
 	},
 	lazy = false,
 	---@module 'neo-tree'
