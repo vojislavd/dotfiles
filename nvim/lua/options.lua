@@ -21,5 +21,5 @@ vim.opt.wrap = false                            -- disable wrap text
 vim.opt.confirm = true                          -- ask for confirmation instead of erroring when try to exit unsaved file
 vim.opt.shortmess:append({ I = true })          -- disable the splash screen
 vim.opt.wildmode = 'longest:full,full'          -- complete the longest common match, and allow tabbing the results to fully complete them
-vim.opt.showmode = false                        -- show current mode in the command line
+vim.opt.showmode = false                        -- hide mode in the command line (lualine shows it)
 vim.opt.updatetime = 100                        -- update time to be 100ms (autocompletion, syntax checking, etc)

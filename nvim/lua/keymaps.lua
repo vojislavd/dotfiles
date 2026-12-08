@@ -10,7 +10,7 @@ vim.keymap.set('v', '<A-k>', ":move '<-2<CR>gv==gv")
 vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { noremap = true, silent = true })
 -- Code actions (e.g. "Import ..." on an unresolved name)
 vim.keymap.set({ 'n', 'v' }, '<leader>ca', vim.lsp.buf.code_action, { noremap = true, silent = true })
--- Reselect visual selection after intendintg
+-- Reselect visual selection after indenting
 vim.keymap.set('v', '<', '<gv')
 vim.keymap.set('v', '>', '>gv')
 
