@@ -7,16 +7,12 @@ return {
 			capabilities = require('cmp_nvim_lsp').default_capabilities(),
 		})
 
-		vim.lsp.config('intelephense', {
-			commands = {
-				IntelephenseIndex = {
-					function()
-						vim.lsp.buf.execute_command({ command = 'intelephense.index.workspace' })
-					end,
-				},
-			},
-
-		})
+		-- :IntelephenseIndex re-indexes the PHP workspace
+		vim.api.nvim_create_user_command('IntelephenseIndex', function()
+			for _, client in ipairs(vim.lsp.get_clients({ name = 'intelephense' })) do
+				client:exec_cmd({ title = 'Index workspace', command = 'intelephense.index.workspace' })
+			end
+		end, { desc = 'Re-index the PHP workspace' })
 
 		vim.lsp.config('rust_analyzer', {
 			settings = {

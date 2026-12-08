@@ -15,7 +15,5 @@
   "nvim-web-devicons": { "branch": "master", "commit": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e" },
   "onedark.nvim": { "branch": "master", "commit": "bc9c9bdc12702dc85e12b8d1475d0099488ef470" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
-  "telescope.nvim": { "branch": "master", "commit": "a0bbec21143c7bc5f8bb02e0005fa0b982edc026" },
-  "vim-commentary": { "branch": "master", "commit": "64a654ef4a20db1727938338310209b6a63f60c9" },
-  "vim-fugitive": { "branch": "master", "commit": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0" }
+  "telescope.nvim": { "branch": "master", "commit": "1e1bab730218eaf97fce743be3f56e51075928ac" }
 }

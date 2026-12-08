@@ -5,9 +5,9 @@ return {
 	config = function()
 		require("bufferline").setup{}
 
-		vim.keymap.set("n", "<Tab>", ":BufferLineCycleNext<CR>", { noremap = true, silent = true })
-		vim.keymap.set("n", "<S-Tab>", ":BufferLineCyclePrev<CR>", { noremap = true, silent = true })
-		vim.keymap.set("n", "<leader>q", ":bd<CR>", { noremap = true, silent = true })
+		vim.keymap.set("n", "<Tab>", "<cmd>BufferLineCycleNext<CR>", { noremap = true, silent = true })
+		vim.keymap.set("n", "<S-Tab>", "<cmd>BufferLineCyclePrev<CR>", { noremap = true, silent = true })
+		vim.keymap.set("n", "<leader>q", "<cmd>bd<CR>", { noremap = true, silent = true })
 	end
 }
 

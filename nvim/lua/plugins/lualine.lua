@@ -23,7 +23,7 @@ return {
 						symbols = { added = ' ', modified = ' ', removed = ' ' }
 					},
 					function()
-						return '󰅭 ' .. vim.pesc(tostring(#vim.tbl_keys(vim.lsp.buf_get_clients())) or '')
+						return '󰅭 ' .. #vim.lsp.get_clients({ bufnr = 0 })
 					end,
 					{
 						'diagnostics',
