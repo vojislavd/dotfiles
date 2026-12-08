@@ -5,6 +5,7 @@ return {
 		spec = {
 			{ '<leader>f', group = 'Find' },
 			{ '<leader>c', group = 'Code' },
+			{ '<leader>g', group = 'Git' },
 		},
 	},
 }
