@@ -24,7 +24,7 @@ todo() {
 alias gst="git status"
 alias cm="git add . && git commit -m"
 alias diff="git diff"
-alias pushm="git push -u origin main"
+alias push="git push -u origin main"
 alias reflog="git reflog"
 alias grst="git restore ."
 
